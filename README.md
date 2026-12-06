@@ -1,115 +1,156 @@
 <!--
-  Ishaan Verma — GitHub profile
-  A concise overview of the systems I build and the problems I enjoy solving.
+  Ishaan Verma | GitHub profile
+  A small engineering log: things built, systems explored, and work in progress.
 -->
 
 <div align="center">
 
-# Ishaan Verma
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,45:102A43,100:155E75&height=210&section=header&text=ISHAAN%20VERMA&fontSize=46&fontColor=EAF6FF&fontAlignY=38&desc=BUILDING%20SYSTEMS%20%7C%20EXPLORING%20IDEAS&descSize=13&descAlignY=59&animation=fadeIn" width="100%" alt="Ishaan Verma — Building systems, exploring ideas" />
 
-### Software Engineer · Backend Systems · Applied AI
+### Software engineer interested in the layers beneath the interface.
 
-*I like understanding how things work — and building things that work well.*
+I like taking things apart to understand how they work — then building my own version.  
+Most of my curiosity lives around **backend systems, distributed computing, data infrastructure, and applied AI**.
 
-Manipal Institute of Technology · B.Tech, Information Technology · 2027
-
-[![GitHub](https://img.shields.io/badge/GitHub-Ishaanv1905-181717?style=flat&logo=github)](https://github.com/Ishaanv1905)
+[![GitHub](https://img.shields.io/badge/GitHub-Ishaanv1905-111827?style=for-the-badge&logo=github)](https://github.com/Ishaanv1905)
+&nbsp;
+[![Repositories](https://img.shields.io/badge/Explore-My%20Repositories-155E75?style=for-the-badge&logo=github)](https://github.com/Ishaanv1905?tab=repositories)
 
 </div>
 
 ---
 
-## About
+## 01 / The things I gravitate towards
 
-I'm an Information Technology student who enjoys building software across the stack, with a particular interest in **backend engineering, distributed systems, databases, and applied AI**.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-I like working on problems where the engineering goes deeper than the interface: designing reliable services, reasoning about concurrency and data, exploring how storage systems work, and using AI to make complex workflows more useful.
+**Systems that keep running**
 
-My projects range from distributed job processing and developer tools to computer vision and machine learning. I'm equally interested in building a system and understanding the trade-offs behind its design.
+Queues, concurrency, rate limiting, fault tolerance, observability, and the design decisions behind reliable services.
 
-## What I like building
+</td>
+<td width="50%" valign="top">
 
-| Area | Interests |
-|---|---|
-| **Backend & distributed systems** | Service design, REST APIs, concurrency, queues, rate limiting, fault tolerance |
-| **Databases & systems** | Storage engines, indexing, query performance, caching, data pipelines |
-| **AI & intelligent tools** | LLM agents, RAG, knowledge graphs, computer vision, applied ML |
-| **Developer experience** | Code intelligence, architecture visualisation, automation, engineering tools |
+**Data that tells a story**
 
-## Selected engineering work
+Storage engines, indexing, query performance, analytics pipelines, and turning raw data into useful signals.
 
-A few areas I've explored through projects and experiments:
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### Codebase Knowledge Graph Agent
-Exploring how large codebases can be understood through static analysis and knowledge graphs — connecting code structure, call flows, dependencies, and LLM-assisted developer workflows.
+**AI with an engineering purpose**
 
-**TypeScript · Python · Neo4j · FAISS · MCP**
+Agents, retrieval, knowledge graphs, computer vision, and machine learning applied to real workflows.
 
-### Distributed Rate-Limited Job Execution Engine
-A multi-tenant job execution system with priority queues, rate limiting, retries, and observability. Built to explore reliable background processing and throughput under load.
+</td>
+<td width="50%" valign="top">
 
-**Node.js · TypeScript · PostgreSQL · Redis · BullMQ · Prometheus**
+**Tools for people who build**
 
-### FileDB — Disk-Based Key-Value Store
-A Bitcask-inspired storage engine exploring append-only writes, in-memory indexing, compaction, write-ahead logging, and crash recovery.
+Developer tooling, code intelligence, automation, architecture visualisation, and better ways to understand software.
 
-**C++ · File I/O · Data Structures**
+</td>
+</tr>
+</table>
 
-### Applied ML & research
-Work across churn prediction, PPE compliance classification, facial recognition, ECG digitisation and classification, and multi-agent reinforcement learning.
+## 02 / Selected builds
 
----
+A few projects from my GitHub that represent the kinds of problems I enjoy exploring.
 
-## Experience
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Microsoft** — Software Engineering Intern  
-*May 2026 – July 2026*
+### <a href="https://github.com/Ishaanv1905/pure-insights-command-center">Pure Insights Command Center</a>
 
-- Built **Audit Insights**, a full-stack analytics pipeline that lets enterprise security admins run queries and view scheduled, visual insights from audit logs across 100+ Microsoft 365 workloads, running on a self-scheduling .NET 8 Azure Function.
-- Designed REST APIs for query submission and a streaming aggregation engine on the Microsoft Graph audit API, summarising ~1M records per query in-stream, under 150 MB peak memory and within API throttling limits.
-- Made query execution idempotent and fault-tolerant: duplicate queue deliveries and transient Graph failures produce no duplicate or lost results using deterministic keys, ETag concurrency, and exponential backoff.
-- Drove cross-team design reviews with Microsoft Graph, Substrate, Audit Search, and data-ingestion teams on API limits and throttling; debugged and validated the pipeline end to end against live audit data.
+An analytics operations dashboard for monitoring report health, detecting orphaned reports, surfacing real-time performance alerts, and analysing cost versus usage.
 
-**Atria Convergence Technologies** — Data Science Intern  
-*June 2025 – August 2025*
+**Interesting bits**
+- Real-time alert lifecycle over WebSockets
+- Report health and anomaly detection
+- Role-based access control
+- Snowflake cost-allocation SQL suite
 
-- Built a churn prediction pipeline on **50K+ daily events** using XGBoost, reaching **0.83 AUC**, with a FastAPI dashboard that identified high-risk customer segments for retention teams.
-- Optimised PostgreSQL query performance to enable **sub-second inference under 5,000+ concurrent requests** using composite indexing and connection pooling.
-- Fine-tuned a pre-trained **CLIP vision-language model** on a Kaggle PPE dataset to classify protective-gear compliance near live high-voltage equipment, reaching **92% accuracy**.
-- Built an **MTCNN facial-recognition pipeline** for attendance management, reaching **95% accuracy across 200+ employees**, served through FastAPI endpoints.
+Node.js · Express · React · SQLite · WebSockets
 
-## Beyond software
+</td>
+<td width="50%" valign="top">
 
-I was part of **Team Manipal Racing**, where I led the Data Acquisition subsystem. I worked on real-time telemetry for an electric ATV, connecting STM32-based sensor systems to a live web dashboard using C++, Python, and Wi-Fi.
+### <a href="https://github.com/Ishaanv1905/multi-agent-dqn-main">Multi-Agent DQN for Cloud Autoscaling</a>
 
-I enjoy the intersection of software and physical systems just as much as purely software projects.
+A reinforcement-learning autoscaler built around independent agents for CPU, memory, network, and scheduling decisions.
 
-## Achievements
+**Interesting bits**
+- Offline workload training and evaluation
+- Live Docker metrics and traffic generation
+- Threshold-based baseline comparison
+- Visualisation of rewards and system behaviour
 
-- **Top 10 National Finalist** — Microsoft AI Unlocked Hackathon 2026, for AIL.
-- **Top 12 teams out of 250** — SAP Hackfest 2025, for an ML-based fraud detection system.
-- **1st Place, Engineering Design** — SAE Baja 2024 and 2025, with Team Manipal Racing.
+Python · DQN · Docker · Node.js · k6
 
-## Tech I work with
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**Languages**  
-Java · Python · C++ · C# · TypeScript · JavaScript · Go · SQL
+### <a href="https://github.com/Ishaanv1905/Safety-Gear-Detection">Safety Gear Detection</a>
 
-**Backend & frameworks**  
-.NET · FastAPI · Node.js · Express · React · REST APIs · gRPC
+A computer-vision system for detecting protective equipment in live or uploaded video, with a browser-facing interface.
 
-**Data & infrastructure**  
-PostgreSQL · Redis · MongoDB · Neo4j · Docker · Kubernetes · Azure · AWS · Linux · Prometheus
+**Interesting bits**
+- YOLOv11 object detection
+- Annotated detection output
+- Flask image-processing API
+- OpenCV-based vision pipeline
 
-**AI & developer tooling**  
-PyTorch · Hugging Face · CLIP · LangChain · FAISS · RAG · LLM agents · MCP
+Python · YOLOv11 · Flask · OpenCV
+
+</td>
+<td width="50%" valign="top">
+
+### More experiments
+
+I keep a range of smaller builds, prototypes, coursework explorations, and ideas in the repositories below. Some are works in progress; I’m gradually documenting and polishing the ones worth taking further.
+
+<a href="https://github.com/Ishaanv1905?tab=repositories">
+  <img src="https://img.shields.io/badge/Browse-all%20repositories-155E75?style=flat-square&logo=github" alt="Browse all repositories" />
+</a>
+
+</td>
+</tr>
+</table>
+
+## 03 / The toolbox
+
+Tools are just tools — these are some of the ones I've used while building and experimenting.
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,cpp,cs,ts,js,go,dotnet,nodejs,react,fastapi,postgres,redis,mongodb,docker,kubernetes,azure,aws,linux,git&perline=10" alt="Technologies: Java, Python, C++, C#, TypeScript, JavaScript, Go, .NET, Node.js, React, FastAPI, PostgreSQL, Redis, MongoDB, Docker, Kubernetes, Azure, AWS, Linux, Git" />
+</p>
+
+## 04 / Activity, not decoration
+
+I want this page to reflect actual work over time. The activity graph and stats below are generated from GitHub account activity; they may take a little time to refresh.
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ishaanv1905&show_icons=true&hide_border=true&bg_color=00000000&title_color=38BDF8&text_color=C9D1D9&icon_color=38BDF8&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ishaanv1905&layout=compact&hide_border=true&bg_color=00000000&title_color=38BDF8&text_color=C9D1D9&langs_count=8" alt="Most used languages" />
+
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ishaanv1905&bg_color=00000000&color=C9D1D9&line=38BDF8&point=7DD3FC&area=true&area_color=0C4A6E&hide_border=true" alt="GitHub contribution activity graph" />
+
+</div>
 
 ---
 
 <div align="center">
 
-*Always building, learning, and occasionally going down a rabbit hole to understand how something works.*
+**Curiosity → experiments → systems that work.**
 
-[![GitHub followers](https://img.shields.io/github/followers/Ishaanv1905?label=Follow&style=social)](https://github.com/Ishaanv1905)
+<sub>If something here catches your interest, feel free to explore the repositories or reach out.</sub>
 
 </div>
