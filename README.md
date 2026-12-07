@@ -1,6 +1,6 @@
 <img src="./assets/banner.svg" alt="Ishaan Verma, software developer" width="100%" />
 
-I build backend systems and developer tools, and lately a lot of AI agent plumbing. I like finding out how something works underneath, then building my own version of it.
+I build backend systems and developer tools, and lately a lot of AI agent engineering. I like finding out how something works underneath, then building my own version of it.
 
 Open to software engineering roles and internships in backend, infrastructure, and AI systems.
 
